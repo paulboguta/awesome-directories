@@ -132,6 +132,7 @@ If you're launching a SaaS, AI tool, indie product, or dev tool, **directory sub
 - **[Easy With AI](https://easywithai.com)** · DA 27 · dofollow · free
 - **[AI Scout](https://aiscout.net)** · DA 25 · dofollow · free
 - **[AI Tool Hunt](https://www.aitoolhunt.com)** · DA 24 · dofollow · free
+- **[ToolWorthy](https://www.toolworthy.ai/)** · link type not checked · paid ($49/$99) — AI software directory with comparisons, alternatives and industry guides; free browsing.
 
 ## Developer Tool Directories
 
