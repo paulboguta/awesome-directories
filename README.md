@@ -111,6 +111,7 @@ If you're launching a SaaS, AI tool, indie product, or dev tool, **directory sub
 - **[SoftwareSuggest](https://www.softwaresuggest.com)** · DR 53 · dofollow · free + paid tier
 - **[Crozdesk](https://crozdesk.com)** · DR 51 · dofollow · free + paid tier
 - **[SoftwareWorld](https://www.softwareworld.co)** · DR 40 · dofollow · free
+- **[Findstack](https://www.findstack.com)** · nofollow (dofollow on paid plans) · free + paid tier — Software reviews, pricing pages and side-by-side comparisons for B2B buyers.
 
 ## AI Tool Directories
 
