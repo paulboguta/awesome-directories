@@ -132,6 +132,7 @@ If you're launching a SaaS, AI tool, indie product, or dev tool, **directory sub
 - **[Easy With AI](https://easywithai.com)** · DA 27 · dofollow · free
 - **[AI Scout](https://aiscout.net)** · DA 25 · dofollow · free
 - **[AI Tool Hunt](https://www.aitoolhunt.com)** · DA 24 · dofollow · free
+- **[Vibeshelf](https://vibeshelf.pro)** · free / $9 fast-track — Editorial gallery for vibe-coded and AI-built apps (free 7-day queue or instant publish + permanent dofollow for $9).
 
 ## Developer Tool Directories
 
