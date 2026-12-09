@@ -41,7 +41,7 @@ If you're launching a SaaS, AI tool, indie product, or dev tool, **directory sub
 - **[Fazier](https://fazier.com)** · DR 45 · nofollow · free
 - **[Launched.io](https://launched.io)** · DR 35 · dofollow · free
 - **[Next Big Product](https://nextbigproduct.com)** · DR 35 · conditional dofollow · free + paid tier
-- **[Uneed](https://www.uneed.best)** · DR 32 · dofollow · free + paid tier
+- **[Uneed](https://www.uneed.best)** · DR 77 · conditional dofollow · free + paid tier
 - **[MicroLaunch](https://microlaunch.net)** · DR 30 · dofollow · free — Daily micro-launches.
 - **[Open Launch](https://openlaunch.ai)** · DR 30 · nofollow · free
 - **[Launch Vault](https://www.launchvault.dev)** · DR 30 · nofollow · free
