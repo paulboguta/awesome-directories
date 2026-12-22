@@ -117,6 +117,7 @@ If you're launching a SaaS, AI tool, indie product, or dev tool, **directory sub
 *AI tool directories. Growing rapidly since 2023; some now rival Product Hunt in traffic for AI builders.*
 
 - **[Toolify](https://www.toolify.ai)** · DR 75 · dofollow · paid
+- **[Tool Index](https://toolindex.net)** · DR 71 · dofollow · free + paid tier — Free tier requires a link back.
 - **[There's An AI For That](https://theresanaiforthat.com)** · DR 62 · dofollow · free + paid tier — Largest AI directory.
 - **[FutureTools](https://futuretools.io)** · DR 55 · dofollow · free — Matt Wolfe's directory.
 - **[TopAI.tools](https://topai.tools)** · DR 55 · dofollow · paid
