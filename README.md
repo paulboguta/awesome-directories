@@ -75,6 +75,7 @@ If you're launching a SaaS, AI tool, indie product, or dev tool, **directory sub
 - **[Startups FYI](https://www.startups.fyi)** · DA 19 · dofollow · free
 - **[FeedMyStartup](https://feedmystartup.com)** · DR 18 · dofollow · free
 - **[PromoteProject](https://promoteproject.com)** · DR 15 · dofollow · free
+- **[CodeTrendy](https://codetrendy.com)** · free + paid tier — Free tier needs a homepage badge and a 30+ day wait.
 
 ## SaaS Directories
 
