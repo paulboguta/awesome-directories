@@ -38,6 +38,7 @@ If you're launching a SaaS, AI tool, indie product, or dev tool, **directory sub
 - **[Peerlist Launchpad](https://peerlist.io)** · DR 64 · nofollow · free — Weekly launchpad (Wed-Sun).
 - **[TinyLaunch](https://www.tinylaunch.com)** · DR 55 · conditional dofollow · free + paid tier — Competitor.
 - **[PeerPush](https://peerpush.net)** · DR 50 · dofollow · free — GEO-friendly: optimizes for AI-readable structured data.
+- **[RankInPublic](https://rankinpublic.xyz)** · DR 55 · dofollow (badge/social) · free — Keyless Agent API (`POST /api/agent/submit`), Remote MCP (`/api/mcp`), `/llms.txt`.
 - **[Fazier](https://fazier.com)** · DR 45 · nofollow · free
 - **[Launched.io](https://launched.io)** · DR 35 · dofollow · free
 - **[Next Big Product](https://nextbigproduct.com)** · DR 35 · conditional dofollow · free + paid tier
