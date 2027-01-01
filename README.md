@@ -82,6 +82,7 @@ If you're launching a SaaS, AI tool, indie product, or dev tool, **directory sub
 
 - **[AlternativeTo](https://alternativeto.net)** · DR 76 · dofollow · free — List as alternative to competitors.
 - **[SaaSHub](https://www.saashub.com)** · DR 76 · dofollow · free — Register then submit.
+- **[AffiliList](https://www.affililist.com/submit)** · DR 30+ · dofollow · paid ($39 one-time) · Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 - **[Similar Sites](https://www.similarsites.com)** · DA 68 · nofollow · free
 - **[Slant](https://slant.co)** · DA 58 · nofollow · free — Community-curated comparisons.
 - **[GoodFirms](https://www.goodfirms.co)** · DA 55 · dofollow · free + paid tier
